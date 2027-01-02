@@ -151,14 +151,14 @@
         <dependency>
             <groupId>org.springdoc</groupId>
             <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
-            <version>3.3.0</version>
+            <version>3.3.1</version>
         </dependency>
 
         <!-- Bucket4j (Rate Limiting) -->
         <dependency>
             <groupId>com.bucket4j</groupId>
             <artifactId>bucket4j_jdk17-core</artifactId>
-            <version>8.23.0</version>
+            <version>8.24.0</version>
         </dependency>
         <!-- iText PDF generation -->
         <dependency>
